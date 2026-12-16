@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": 18,
+      "title": "Capivara entre flores",
+      "theme": "Animais",
+      "file": "arte-001.jpg",
+      "sha256": "7c037983d1e65874808dba5c947db71271b8e489e610e7aadb6e40e48a1ad416"
+    },
+    {
+      "id": 19,
+      "title": "Panquecas de morango",
+      "theme": "Sabores",
+      "file": "arte-002.jpg",
+      "sha256": "38adb0b49acc4a8c9cfffe779e21338fc1f953800fb11b5cbc35b491ffaa13e7"
+    },
+    {
+      "id": 20,
+      "title": "Farol das ondas",
+      "theme": "Mar",
+      "file": "arte-003.jpg",
+      "sha256": "1b54c9d93cbf2f3baf3e43c8c3c864231550e94e30d3bc24d73a7617cbb8dc99"
+    },
+    {
+      "id": 21,
+      "title": "Estufa de vidro",
+      "theme": "Miniaturas",
+      "file": "arte-004.jpg",
+      "sha256": "ce8338584f5e846d47a6b1dd821ece4d269b5390fc347ba7dfedf1964fa92661"
+    },
+    {
+      "id": 22,
+      "title": "A arte do bonsai",
+      "theme": "Pessoas",
+      "file": "arte-005.jpg",
+      "sha256": "301516d55b476251e3ea222cb782ad7d70cc6caef4afe3ec0d58be00c70f0ce2"
+    },
+    {
+      "id": 23,
+      "title": "O ceramista",
+      "theme": "Pessoas",
+      "file": "arte-006.jpg",
+      "sha256": "2d63895138145194541357d68f4cea545a42d7503e47db414bb0948a9bbc969f"
+    },
+    {
+      "id": 24,
+      "title": "Balão sobre colinas",
+      "theme": "Lugares",
+      "file": "arte-007.jpg",
+      "sha256": "35a46af356716ea59e770e3a30ccce051bdda1a08fa2cfa36d5dc3f1194e06b0"
+    },
+    {
+      "id": 25,
+      "title": "Arara em aquarela",
+      "theme": "Animais",
+      "file": "arte-008.jpg",
+      "sha256": "5380d90ea0f06671dd775d2c1035715896b18394b67fb85c047fc88191d12c3b"
+    },
+    {
+      "id": 26,
+      "title": "Expresso das montanhas",
+      "theme": "Miniaturas",
+      "file": "arte-009.jpg",
+      "sha256": "21cc6f974538d34cf6076633619d7661f6b0a06d84c2c4efe68fac99cdb9cd50"
+    },
+    {
+      "id": 27,
+      "title": "Sombra à beira-mar",
+      "theme": "Praias",
+      "file": "arte-010.jpg",
+      "sha256": "bf5f464bbaaf29f2770460d03f31aa124d09dc4d3cdc5783298150c2ec05db07"
+    },
+    {
+      "id": 28,
+      "title": "Fachadas em tons pastéis",
+      "theme": "Arquitetura",
+      "file": "arte-011.jpg",
+      "sha256": "0fb2f2c0eefbbdab307578810adc6714b52010decd1905662b62ad28e21cfe86"
+    },
+    {
+      "id": 29,
+      "title": "Ponte sobre a baía",
+      "theme": "Arquitetura",
+      "file": "arte-012.jpg",
+      "sha256": "be4577cda60085d25a54bab1b9e6a6f4b8ed5c8663ceebcf9263b2c963771086"
+    },
+    {
+      "id": 30,
+      "title": "Biblioteca do jardim",
+      "theme": "Arquitetura",
+      "file": "arte-013.jpg",
+      "sha256": "d43d18fd2f31b0b5deef0e3cd902aa60d1bb1f0188eb418cd33849bdf24ab356"
+    },
+    {
+      "id": 31,
+      "title": "Passeio na orla",
+      "theme": "Cidades",
+      "file": "arte-014.jpg",
+      "sha256": "bd8eaa898a7dca758fe655a4fcdc8c9e64dd3db58c35cecf08970d52624212f2"
+    },
+    {
+      "id": 32,
+      "title": "Luz na estação",
+      "theme": "Arquitetura",
+      "file": "arte-015.jpg",
+      "sha256": "81dbf11be1ae7b54b022595954cbd3f6633e13571027db1be52f7e3b6d14b7cd"
+    },
+    {
+      "id": 33,
+      "title": "Barcos na areia",
+      "theme": "Praias",
+      "file": "arte-016.jpg",
+      "sha256": "32cb26a6719450e829f6c5c1bfb3cfc121e1b70dcf35ad0fd8f03f98eac54550"
+    },
+    {
+      "id": 34,
+      "title": "Praça das árvores",
+      "theme": "Cidades",
+      "file": "arte-017.jpg",
+      "sha256": "fa3d1cb963fac6b6198f6e225aae5f878964cc0677873bec346b0c81439de3dc"
+    },
+    {
+      "id": 35,
+      "title": "Vila nas falésias",
+      "theme": "Praias",
+      "file": "arte-018.jpg",
+      "sha256": "cbc5d47be9f1dd46f361a258515646ac5a143496c5bae7eb7b21fe31551e1091"
+    },
+    {
+      "id": 36,
+      "title": "Tamanduá do cerrado",
+      "theme": "Animais",
+      "file": "arte-019.jpg",
+      "sha256": "c4b64e6b41183ee358b7bf165605a9a5542ec17031fad02ee195a2ee5415b2b1"
+    },
+    {
+      "id": 37,
+      "title": "Pão de queijo",
+      "theme": "Sabores",
+      "file": "arte-020.jpg",
+      "sha256": "8f815af3a5ac8d90517fe012c68dc89258d62201d64275ea2114c3bdc0f1ba49"
+    },
+    {
+      "id": 38,
+      "title": "Cascata da serra",
+      "theme": "Lugares",
+      "file": "arte-021.jpg",
+      "sha256": "6c3106cbaca400c9dd61915af3da82a72ee79c2f414548980b32a1a45bda9b52"
+    },
+    {
+      "id": 39,
+      "title": "Oficina musical",
+      "theme": "Objetos",
+      "file": "arte-022.jpg",
+      "sha256": "34af498ed211e8dc899580a2be31d5c812a0f38f374eaf898c3f776067da9eb5"
+    },
+    {
+      "id": 40,
+      "title": "Bicicleta florida",
+      "theme": "Objetos",
+      "file": "arte-023.jpg",
+      "sha256": "de482aed7b14b7d94a9599b504a7cdcf57c82948e6665b76e82a37e50369e3a1"
+    },
+    {
+      "id": 41,
+      "title": "A astrônoma",
+      "theme": "Pessoas",
+      "file": "arte-024.jpg",
+      "sha256": "96a5b1a8dd07ef15daaae59d7a12d0a8eba7933a1fa06bbfe0d600049402b224"
+    },
+    {
+      "id": 42,
+      "title": "Carpas e lótus",
+      "theme": "Animais",
+      "file": "arte-025.jpg",
+      "sha256": "a24fe38aceb6bdb7a84fb091fed1146f90e2434e6f8208f14c571cbb65fe61a4"
+    },
+    {
+      "id": 43,
+      "title": "Passeio espacial",
+      "theme": "Espaço",
+      "file": "arte-026.jpg",
+      "sha256": "ca45ad05045a9263b6d8970484f125cf786961d36ae65ab7f43842fdee25e722"
+    },
+    {
+      "id": 44,
+      "title": "Abacaxi de papel",
+      "theme": "Sabores",
+      "file": "arte-027.jpg",
+      "sha256": "38a628dd2f51185f1c245cb826772d70232fbf54a20d97e5742caf4fa7ec9c88"
+    }
+  ]
+}
